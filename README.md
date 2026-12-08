@@ -6,16 +6,16 @@
   <br>
   <p>
     <a href="https://github.com/AlessandroMoreira19">
-      <img src="https://img.shields.io/badge/GitHub-AlessandroMoreira19-181717?style=for-the-badge&logo=github" alt="GitHub">
+      <img src="https://img.shields.io/badge/-AlessandroMoreira19-181717?style=for-the-badge&logo=github" alt="GitHub">
     </a>
   </p>
   <p>
     <a href="https://www.linkedin.com/in/alessandro-di-pietro-moreira-b3273737a">
-      <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Alessandro%20Moreira-0A66C2?style=for-the-badge&logo=linkedin-white" alt="LinkedIn">
+      <img src="https://custom-icon-badges.demolab.com/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white" alt="LinkedIn">
     </a>
     &nbsp;&nbsp;
-    <a href="https://developer-portfolio-142edf.netlify.app">
-      <img src="https://img.shields.io/badge/Portfolio-Alessandro%20Moreira-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio Netlify">
+    <a href="https://developer-portfolio-142edf.netlify.app/">
+      <img src="https://img.shields.io/badge/-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio Netlify">
     </a>
   </p>
 </div>
