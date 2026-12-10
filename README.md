@@ -20,87 +20,49 @@
   </p>
 </div>
 
+---
+
 ## 👨‍💻 Sobre mim
 
-- 📚 Estudo e desenvolvo projetos na área de tecnologia, buscando transformar conceitos em soluções práticas.
-- 🛠️ Tenho experiência acadêmica e prática com desenvolvimento web, mobile, programação orientada a objetos e estruturas de dados.
-- ☁️ Estou explorando computação em nuvem e aprendizado por meio da **AWS Cloud Quest: Cloud Practitioner**.
-- 🚀 Gosto de aprender novas tecnologias, resolver problemas e evoluir a qualidade dos meus projetos.
+- 📚 Estudo e desenvolvo projetos na área de tecnologia, transformando conceitos acadêmicos e necessidades práticas em software.
+- 🛠️ Tenho experiência prática em desenvolvimento web, mobile, orientação a objetos, bancos de dados e estruturas de dados.
+- ☁️ Estou aprofundando conhecimentos em computação em nuvem e boas práticas de engenharia de software.
+- 🚀 Focado em evoluir a qualidade técnica do código, documentação e portfólio contínuo.
+
+---
 
 ## 🧰 Tecnologias e ferramentas
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</div>
+`Java` `Python` `JavaScript` `React` `React Native` `Expo` `Node.js` `HTML5` `CSS3` `PostgreSQL` `MongoDB` `Firebase` `AWS` `Git`
+
+---
 
 ## 🌟 Projetos em destaque
 
-### 🎵 [ECHO Music Player](https://github.com/AlessandroMoreira19)
-Reprodutor de músicas desenvolvido com React Native, Expo e Firebase, com fila arrastável, extração de metadados ID3v2 e capas com cache local, playlists, temas claro/escuro personalizáveis e persistência com AsyncStorage.
+### 🎵 ECHO Music Player
+Reprodutor de músicas desenvolvido com **React Native, Expo e Firebase**, com extração de metadados ID3, gerenciamento de fila, capas de playlists, temas claro/escuro e persistência local.
+- 🔗 [Repositório no GitHub](https://github.com/AlessandroMoreira19/URL_DO_REPO_ECHO) · [Detalhes no Portfólio](https://developer-portfolio-142edf.netlify.app/projeto/echo-music-player)
 
-### 🏋️ [Feitness Club](https://github.com/AlessandroMoreira19/feitness-club)
-Sistema web full stack para agendamento de aulas fitness, com Node.js, Express, MongoDB Atlas e interface interativa.
+### 💸 FinancePulse
+Aplicativo mobile de gestão financeira para micro-negócios, focado no registro rápido de entradas e saídas com **React Native, Expo e Firebase Realtime Database**.
+- 🔗 [Repositório no GitHub](https://github.com/AlessandroMoreira19/URL_DO_REPO_FINANCEPULSE) · [Detalhes no Portfólio](https://developer-portfolio-142edf.netlify.app/projeto/financepulse)
 
-### 📺 [FEI TV](https://github.com/AlessandroMoreira19/fei-tv)
-Aplicação desktop em Java para explorar conteúdos multimídia, com interface Swing, arquitetura MVC e banco de dados PostgreSQL.
+### 📺 FEI TV
+Sistema desktop de catalogação multimídia estruturado em **Java Swing**, arquitetura **MVC** e persistência em **PostgreSQL**, com sessões de usuário, reações e favoritos.
+- 🔗 [Repositório no GitHub](https://github.com/AlessandroMoreira19/URL_DO_REPO_FEITV) · [Detalhes no Portfólio](https://developer-portfolio-142edf.netlify.app/projeto/feitv-java)
 
-### 🌿 [HortiFruti](https://github.com/AlessandroMoreira19/front-end-hortifruti)
-Aplicação em React voltada à gestão financeira e ao fluxo de caixa de pequenos negócios, com dashboard e exportação de relatórios.
+### 🌿 Hortifruti Front-End
+Protótipo web em **React** voltado ao controle financeiro e gestão de pequenos negócios do setor de hortifruti.
+- 🔗 [Repositório no GitHub](https://github.com/AlessandroMoreira19/URL_DO_REPO_HORTIFRUTI) · [Detalhes no Portfólio](https://developer-portfolio-142edf.netlify.app/projeto/hortifruti-front-end)
 
-### ⌨️ [Jogo de Digitação](https://github.com/AlessandroMoreira19/JogoDigitacao)
-Jogo desenvolvido em Java para praticar velocidade e precisão de digitação.
-
-### 🧠 [Laboratórios de Estrutura de Dados](https://github.com/AlessandroMoreira19/laboratorios_estrutura_dados)
-Implementações práticas de algoritmos e estruturas de dados usando Python.
-
-<!--
-## ☁️ Aprendizado e certificações
-
-- **AWS Cloud Quest: Cloud Practitioner — Training Badge**  
-  Badge de treinamento emitido pela Amazon Web Services Training and Certification.  
-  [Ver meu perfil no GitHub](https://github.com/AlessandroMoreira19)
--->
-
-<!--
-## 📈 Atividade no GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlessandroMoreira19&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlessandroMoreira19&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas">
-</div>
--->
-## 🤝 Vamos nos conectar?
-
-Confira meus repositórios para acompanhar meus projetos, estudos e minha evolução na programação.
-
-<div align="center">
-  <a href="https://github.com/AlessandroMoreira19">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/alessandro-di-pietro-moreira-b3273737a">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://www.instagram.com/alessandro.dpm/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://developer-portfolio-142edf.netlify.app/">
-    <img src="https://img.shields.io/badge/-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio Netlify">
-  </a>
-</div>
+### 🛠️ Outros estudos e laboratórios
+- **[Feitness Club](https://github.com/AlessandroMoreira19/URL_DO_REPO_FEITNESS):** Aplicação web full stack para agendamento de aulas fitness com Node.js, Express e MongoDB Atlas.
+- **[Laboratórios de Estrutura de Dados](https://github.com/AlessandroMoreira19/URL_DO_REPO_ESTRUTURA_DADOS):** Implementações práticas de estruturas de dados e algoritmos.
 
 ---
-<div align="center">
-  <i>“A melhor forma de aprender é construir, testar e melhorar continuamente.”</i>
-</div>
+
+## 🤝 Vamos nos conectar?
+
+Confira meus repositórios individuais para ver o código-fonte, arquitetura e instruções de execução de cada projeto.
+
+*“A melhor forma de aprender é construir, testar e melhorar continuamente.”*
