@@ -11,8 +11,8 @@
     <a href="https://www.linkedin.com/in/alessandro-di-pietro-moreira-b3273737a">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="https://developer-portfolio-142edf.netlify.app/">
-      <img src="https://img.shields.io/badge/Portfólio-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Portfólio" />
+    <a href="https://alessandromoreira19.vercel.app/">
+      <img src="https://img.shields.io/badge/Portfólio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfólio" />
     </a>
   </p>
 </div>
@@ -27,15 +27,15 @@
   <tr>
     <td width="50%" valign="top">
       <strong>Foco Técnico</strong><br><br>
-      • Desenvolvimento <strong>Web, Mobile e Desktop</strong><br>
-      • Arquitetura de software e <strong>Orientação a Objetos</strong><br>
-      • Modelagem de <strong>Bancos de Dados</strong> e Estruturas de Dados
+- Desenvolvimento <strong>Web, Mobile e Desktop</strong><br>
+- Arquitetura de software e <strong>Orientação a Objetos</strong><br>
+- Modelagem de <strong>Bancos de Dados</strong> e Estruturas de Dados
     </td>
     <td width="50%" valign="top">
       <strong>Evolução Contínua</strong><br><br>
-      • Aprofundando estudos em <strong>Computação em Nuvem (AWS)</strong><br>
-      • Boas práticas de código, versionamento e testes<br>
-      • Construção constante de projetos de portfólio
+- Aprofundando estudos em <strong>Computação em Nuvem (AWS)</strong><br>
+- Boas práticas de código, versionamento e testes<br>
+- Construção constante de projetos de portfólio
     </td>
   </tr>
 </table>
@@ -66,26 +66,26 @@
         <code>React Native</code> <code>Expo</code> <code>Firebase</code>
       </p>
       <p>
-        <a href="https://github.com/AlessandroMoreira19/URL_DO_REPO_ECHO">
+        <a href="https://github.com/AlessandroMoreira19/ECHOMusicPlayer">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
-        <a href="https://developer-portfolio-142edf.netlify.app/projeto/echo-music-player">
-          <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=netlify&logoColor=white" alt="Detalhes" />
+        <a href="https://alessandromoreira19.vercel.app/projetos/echo-music-player">
+          <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Detalhes" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>💸 FinancePulse</h3>
-      <p>Aplicativo mobile de gestão financeira voltado a micro-negócios, com foco em registro ágil de entradas, saídas e controle de caixa em tempo real.</p>
+      <h3>🏋️ Feitness Club</h3>
+      <p>Sistema web full stack para gerenciamento e agendamento de aulas personalizadas com validação de vagas, bloqueio de duplicidade e gráficos em HTML5 Canvas.</p>
       <p>
-        <code>React Native</code> <code>Expo</code> <code>Firebase RTDB</code>
+        <code>Node.js</code> <code>Express</code> <code>MongoDB Atlas</code>
       </p>
       <p>
-        <a href="https://github.com/AlessandroMoreira19/URL_DO_REPO_FINANCEPULSE">
+        <a href="https://github.com/AlessandroMoreira19/feitness-club">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
-        <a href="https://developer-portfolio-142edf.netlify.app/projeto/financepulse">
-          <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=netlify&logoColor=white" alt="Detalhes" />
+        <a href="https://alessandromoreira19.vercel.app/projetos/feitness-club">
+          <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Detalhes" />
         </a>
       </p>
     </td>
@@ -98,11 +98,11 @@
         <code>Java Swing</code> <code>MVC</code> <code>PostgreSQL</code>
       </p>
       <p>
-        <a href="https://github.com/AlessandroMoreira19/URL_DO_REPO_FEITV">
+        <a href="https://github.com/AlessandroMoreira19/fei-tv">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
-        <a href="https://developer-portfolio-142edf.netlify.app/projeto/feitv-java">
-          <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=netlify&logoColor=white" alt="Detalhes" />
+        <a href="https://alessandromoreira19.vercel.app/projetos/feitv-java">
+          <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Detalhes" />
         </a>
       </p>
     </td>
@@ -113,11 +113,11 @@
         <code>React</code> <code>JavaScript</code> <code>UI/UX</code>
       </p>
       <p>
-        <a href="https://github.com/AlessandroMoreira19/URL_DO_REPO_HORTIFRUTI">
+        <a href="https://github.com/AlessandroMoreira19/front-end-hortifruti">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
-        <a href="https://developer-portfolio-142edf.netlify.app/projeto/hortifruti-front-end">
-          <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=netlify&logoColor=white" alt="Detalhes" />
+        <a href="https://alessandromoreira19.vercel.app/projetos/hortifruti-front-end">
+          <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Detalhes" />
         </a>
       </p>
     </td>
@@ -128,7 +128,6 @@
   <summary><strong>Outros estudos e laboratórios</strong></summary>
   <br>
   <ul>
-    <li><strong><a href="https://github.com/AlessandroMoreira19/URL_DO_REPO_FEITNESS">Feitness Club</a></strong> — Aplicação web full stack para agendamento de aulas fitness (<code>Node.js</code>, <code>Express</code>, <code>MongoDB Atlas</code>).</li>
     <li><strong><a href="https://github.com/AlessandroMoreira19/URL_DO_REPO_ESTRUTURA_DADOS">Laboratórios de Estrutura de Dados</a></strong> — Implementações práticas de estruturas de dados e algoritmos.</li>
   </ul>
 </details>
