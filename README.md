@@ -2,13 +2,13 @@
 
 <div align="center">
   <h1>Alessandro Moreira</h1>
-  
+
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Desenvolvedor+Full+Stack+%26+Mobile;Explorando+Arquitetura+%26+Computa%C3%A7%C3%A3o+em+Nuvem" alt="Typing SVG" />
   </a>
 
   <p>
-    <a href="https://www.linkedin.com/in/alessandro-di-pietro-moreira-b3273737a">
+    <a href="https://www.linkedin.com/in/alessandrodpm">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://alessandromoreira19.vercel.app/">
@@ -21,7 +21,7 @@
 
 ### Sobre mim
 
-> Desenvolvedor em formação focado em transformar problemas práticos e fundamentos acadêmicos em software limpo, escalável e bem documentado.
+> Desenvolvedor em formação focado em transformar problemas práticos e fundamentos de engenharia em software limpo, escalável e bem documentado.
 
 <table>
   <tr>
@@ -60,13 +60,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎵 ECHO Music Player</h3>
-      <p>Reprodutor de músicas mobile com extração de metadados ID3, gerenciamento de fila, capas de playlists, temas claro/escuro e persistência local.</p>
+      <h3>🎵 Echo Music Player</h3>
+      <p>Reprodutor de músicas multiplataforma Offline-First com parser binário ID3v2 em JS puro, fila reordenável por gestos, temas claro/escuro e sincronização no Firebase.</p>
       <p>
         <code>React Native</code> <code>Expo</code> <code>Firebase</code>
       </p>
       <p>
-        <a href="https://github.com/AlessandroMoreira19/ECHOMusicPlayer">
+        <a href="https://github.com/AlessandroMoreira19/echo-music-player">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
         <a href="https://alessandromoreira19.vercel.app/projetos/echo-music-player">
@@ -75,13 +75,13 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🏋️ Feitness Club</h3>
-      <p>Sistema web full stack para gerenciamento e agendamento de aulas personalizadas com validação de vagas, bloqueio de duplicidade e gráficos em HTML5 Canvas.</p>
+      <h3>🏋️ Fitness Club Booking</h3>
+      <p>Sistema web full stack para gerenciamento e agendamento de aulas personalizadas com controle de vagas por turma, bloqueio de CPF duplicado e gráficos em HTML5 Canvas.</p>
       <p>
         <code>Node.js</code> <code>Express</code> <code>MongoDB Atlas</code>
       </p>
       <p>
-        <a href="https://github.com/AlessandroMoreira19/feitness-club">
+        <a href="https://github.com/AlessandroMoreira19/fitness-club-booking">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
         <a href="https://alessandromoreira19.vercel.app/projetos/feitness-club">
@@ -92,13 +92,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📺 FEI TV</h3>
-      <p>Sistema desktop de catalogação multimídia estruturado em arquitetura MVC, com sessões de usuário, sistema de reações e lista de favoritos.</p>
+      <h3>🎬 CineVault Java</h3>
+      <p>Sistema desktop de catalogação multimídia (filmes, séries e músicas) estruturado em arquitetura MVC + DAO, com controle de sessão, sistema de reações e favoritos.</p>
       <p>
         <code>Java Swing</code> <code>MVC</code> <code>PostgreSQL</code>
       </p>
       <p>
-        <a href="https://github.com/AlessandroMoreira19/fei-tv">
+        <a href="https://github.com/AlessandroMoreira19/cinevault-java">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
         <a href="https://alessandromoreira19.vercel.app/projetos/feitv-java">
@@ -107,13 +107,13 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌿 Hortifruti Front-End</h3>
-      <p>Protótipo web moderno voltado ao controle financeiro, fluxo de caixa e gestão operacional de pequenos negócios do setor de hortifruti.</p>
+      <h3>🌿 Hortifruti Cashflow</h3>
+      <p>SPA de gestão financeira, controle diário de fluxo de caixa, gráficos interativos em Recharts e exportação de relatórios em PDF e Excel estilizado.</p>
       <p>
-        <code>React</code> <code>JavaScript</code> <code>UI/UX</code>
+        <code>React</code> <code>Vite</code> <code>Recharts</code>
       </p>
       <p>
-        <a href="https://github.com/AlessandroMoreira19/front-end-hortifruti">
+        <a href="https://github.com/AlessandroMoreira19/hortifruti-cashflow">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
         <a href="https://alessandromoreira19.vercel.app/projetos/hortifruti-front-end">
@@ -124,11 +124,13 @@
   </tr>
 </table>
 
-<details>
-  <summary><strong>Outros estudos e laboratórios</strong></summary>
+<details open>
+  <summary><strong>Outros estudos e projetos</strong></summary>
   <br>
   <ul>
-    <li><strong><a href="https://github.com/AlessandroMoreira19/URL_DO_REPO_ESTRUTURA_DADOS">Laboratórios de Estrutura de Dados</a></strong> — Implementações práticas de estruturas de dados e algoritmos.</li>
+    <li><strong><a href="https://github.com/AlessandroMoreira19/data-structures-from-scratch">Data Structures From Scratch</a></strong> — Implementações do zero em C e Python de Max-Heap, Tabela Hash, Pilha Dinâmica, Fila Dinâmica, Lista Encadeada e Álgebra Vetorial.</li>
+    <li><strong><a href="https://github.com/AlessandroMoreira19/typing-speed-trainer">Typing Speed Trainer</a></strong> — Aplicação desktop em Java Swing (MVC) para treino de precisão de digitação com feedback visual em tempo real e persistência de recordes.</li>
+    <li><strong><a href="https://github.com/AlessandroMoreira19/portfolio-2027-hub">Portfolio 2027 Hub</a></strong> — Hub de governança, arquitetura e validação automatizada em Python (CI/GitHub Actions) do Roadmap de Engenharia de Software 2027.</li>
   </ul>
 </details>
 
