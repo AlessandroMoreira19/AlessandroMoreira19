@@ -84,7 +84,7 @@
         <a href="https://github.com/AlessandroMoreira19/fitness-club-booking">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
-        <a href="https://alessandromoreira19.vercel.app/projetos/feitness-club">
+        <a href="https://alessandromoreira19.vercel.app/projetos/fitness-club-booking">
           <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Detalhes" />
         </a>
       </p>
@@ -101,7 +101,7 @@
         <a href="https://github.com/AlessandroMoreira19/cinevault-java">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
-        <a href="https://alessandromoreira19.vercel.app/projetos/feitv-java">
+        <a href="https://alessandromoreira19.vercel.app/projetos/cinevault-java">
           <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Detalhes" />
         </a>
       </p>
@@ -116,7 +116,7 @@
         <a href="https://github.com/AlessandroMoreira19/hortifruti-cashflow">
           <img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" />
         </a>
-        <a href="https://alessandromoreira19.vercel.app/projetos/hortifruti-front-end">
+        <a href="https://alessandromoreira19.vercel.app/projetos/hortifruti-cashflow">
           <img src="https://img.shields.io/badge/Detalhes-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Detalhes" />
         </a>
       </p>
